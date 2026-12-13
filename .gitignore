@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDE and local OS files
+.idea/
+.vscode/
+.DS_Store
